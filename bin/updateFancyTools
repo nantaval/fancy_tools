@@ -1,0 +1,10 @@
+#!/bin/bash
+
+cd ~/src/fancy_tools || exit
+
+git checkout main 2>/dev/null || echo "branche main absente"
+git pull 2>/dev/null || echo "pas de remote"
+
+cp bin/updateFancyTools ~/bin/updateFancyTools
+
+echo "Mise à jour terminée"
